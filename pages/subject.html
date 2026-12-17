@@ -35,11 +35,23 @@
     </footer>
     <script>
         const p = new URLSearchParams(location.search), g = p.get("grade") || "4", s = p.get("subject") || "Computer";
-        const data = { "4": { "Computer": ["Introduction to Computers", "Parts of a Computer", "Keyboard & Mouse"], "Artificial Intelligence": ["What is AI?", "AI Around Us"] }, "5": { "Computer": ["Computer Hardware", "Computer Software", "Files & Folders"], "Artificial Intelligence": ["AI in Everyday Life", "Smart Machines"] }, "6": { "Computer": ["Computer Fundamentals", "Operating Systems", "Internet Basics"], "Artificial Intelligence": ["Introduction to AI", "Data and AI"] }, "7": { "Computer": ["Networks", "Internet Safety", "Word Processing"], "Artificial Intelligence": ["Machine Learning Basics", "AI Applications"] }, "8": { "Computer": ["Programming Basics", "Web Technologies", "Cyber Safety"], "Artificial Intelligence": ["Machine Learning", "Computer Vision"] }, "9": { "Computer": ["Advanced Programming", "Database Basics", "Digital Citizenship"], "Artificial Intelligence": ["AI & Society", "Natural Language Processing"] } };
+        const data = {
+            "4": { "Computer": ["Introduction to Computers", "Parts of a Computer", "Keyboard & Mouse"], "Artificial Intelligence": ["What is AI?", "AI Around Us"] }, "5": { "Computer": ["Computer Hardware", "Computer Software", "Files & Folders"], "Artificial Intelligence": ["AI in Everyday Life", "Smart Machines"] },
+
+            "6": { "Computer": ["Fundamentals of Computer", "Formulas & Functions in Excel", "Charts in Excel", "Krita - An Introduction", "Learn HTML5 & CSS3", "Formatting a Webpage", "Introduction toMObile Apps", "Internet Services", "Algorithm, Flowchart & Mind Maps", "Introduction to Python", "Intelligence & AI Approaches"], "Artificial Intelligence": ["Introduction to AI", "Data and AI", "AI at a Glance"] },
+
+            "7": { "Computer": ["Networks", "Internet Safety", "Word Processing"], "Artificial Intelligence": ["Machine Learning Basics", "AI Applications"] }, "8": { "Computer": ["Programming Basics", "Web Technologies", "Cyber Safety"], "Artificial Intelligence": ["Machine Learning", "Computer Vision"] }, "9": { "Computer": ["Advanced Programming", "Database Basics", "Digital Citizenship"], "Artificial Intelligence": ["AI & Society", "Natural Language Processing"] }
+        };
         document.getElementById("title").textContent = `Grade ${g} — ${s}`; document.getElementById("crumb").textContent = `Grade ${g} → ${s}`;
-        document.getElementById("chapters").innerHTML = (data[g]?.[s] || []).map((c, i) => `<article class="chapter-card"><h3>Chapter ${i + 1}</h3><h3>${c}</h3><p>Study notes, questions & answers, downloadable files and lesson videos.</p><div class="chapter-links"><a href="#">📚 Notes</a><a href="#">❓ Q&A</a><a href="#">📄 Files</a><a href="#">▶ Video</a></div></article>`).join("");
+        document.getElementById("chapters").innerHTML = (data[g]?.[s] || []).map((c, i) => `<article class="chapter-card"><h3>Chapter ${i + 1}</h3><h3>${c}</h3><p>Study notes, questions & answers, downloadable files and lesson videos.</p>
+            <div class="chapter-links">
+                <a href="./notes.html">📚 Notes</a>
+                </div>
+                </article>`).join("");
     </script>
-    <script src="../js/main.js"></script>
+    <script src="../js/main.js">
+
+    </script>
 </body>
 
 </html>
