@@ -12,6 +12,17 @@
     "Artificial Intelligence"
   ],
   "chapters": {
+    "3": {
+      "Computer": [
+        "Introduction to Computers",
+        "Parts of a Computer",
+        "Keyboard & Mouse"
+      ],
+      "Artificial Intelligence": [
+        "What is AI?",
+        "AI Around Us"
+      ]
+    },
     "4": {
       "Computer": [
         "Introduction to Computers",
